@@ -363,3 +363,9 @@ gradle-app.setting
 # gradle/wrapper/gradle-wrapper.properties
 
 # End of https://www.gitignore.io/api/bower,eclipse,emacs,gradle,intellij,java,linux,macos,maven,node,vim,windows
+
+### Vale: downloaded by .github/scripts/vale.sh ###
+.github/vale/bin/
+.github/vale/styles/ai-tells/
+.github/vale/styles/ai-tells-commits/
+.github/vale/styles/.version
